@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-readiness-llms-txt-auditor",
+  "title": "Website AI-Readiness, llms.txt & JSON-LD Auditor (GEO/AEO)",
+  "description": "Audits any list of public URLs for AI search & agent readiness: scores 0-100 across llms.txt / llms-full.txt, robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot, Google-Extended), JSON-LD Schema.org validity, canonical/OG metadata, and TTFB latency.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "zero-dep-node-auditor"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "AI Readiness Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": [
+              "url",
+              "score",
+              "grade",
+              "hasLlmsTxt",
+              "aiCrawlersAllowed",
+              "jsonLdValidCount",
+              "httpStatus",
+              "ttfbMs",
+              "issuesCount"
+            ]
+          },
+          "display": { "component": "table" }
+        }
+      }
+    }
+  }
+}
