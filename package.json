@@ -1,0 +1,29 @@
+{
+  "name": "ai-readiness-audit-actor",
+  "version": "1.0.0",
+  "description": "Zero-dependency Website AI-Readiness, llms.txt, AI-Crawler robots.txt & JSON-LD Auditor — runs standalone as a Node CLI or as a Pay-Per-Event Apify Store Actor / MCP Tool.",
+  "type": "module",
+  "main": "src/main.js",
+  "bin": {
+    "ai-readiness-audit": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/auditor.test.mjs"
+  },
+  "keywords": [
+    "apify-actor",
+    "llms-txt",
+    "ai-seo",
+    "geo-audit",
+    "json-ld",
+    "robots-txt",
+    "mcp",
+    "zero-dependency"
+  ],
+  "author": "Lin Wei <https://github.com/wei1212wei>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
